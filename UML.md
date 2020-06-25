@@ -3,4 +3,4 @@ UML Class Diagram
 ![Ecommerce_uml](https://github.com/KavachNetworks/Varun_Ecommerce/blob/master/uml.png)
 ## uml class diagram for ecommerce
 
-![Ecommerce_uml](https://github.com/KavachNetworks/Varun_Ecommerce/blob/master/UseCaseDiagram.png)
+![Ecommerce_uml](https://github.com/KavachNetworks/Varun_Ecommerce/blob/master/UseCaseDiagram.jpg)
